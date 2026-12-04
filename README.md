@@ -15,6 +15,9 @@ $$\Longleftrightarrow\qquad \text{there is no prime strictly between } p \text{ 
 
 For consecutive primes $(p, q)$, equality holds iff $n = 1$, $n = p^a$, or $n = q^b$ ($a, b \ge 1$), and the bound holds *a fortiori* with $\sigma_1(n)$ replacing $\psi(n)$.
 
+![Grid of pairs (p, q) up to 41 showing exact prime-gap equivalence](figures/prime-gap-grid.svg)
+*For each pair $2 \le p < q \le 41$, a filled cell means the inequality holds for every $n$ tested. The filled cells are exactly the pairs with no prime strictly between $p$ and $q$.*
+
 ### Proof Idea
 
 - **Necessity ($\Rightarrow$):** Evaluating at a prime $n = r$ yields the exact residual $\frac{(r - p)(r - q)}{r^2(r + 1)}$, which is strictly negative for $p < r < q$.
