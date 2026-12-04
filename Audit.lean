@@ -1,0 +1,7 @@
+import PrimeGapCharacterization
+
+#print axioms PrimeGapCharacterization.prime_gap_3d_real_finset
+#print axioms PrimeGapCharacterization.prime_gap_3d_euler_prod
+#print axioms PrimeGapCharacterization.prime_gap_3d_iff
+#print axioms PrimeGapCharacterization.prime_gap_3d_two_three
+#print axioms PrimeGapCharacterization.prime_gap_3d_three_five

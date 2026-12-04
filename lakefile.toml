@@ -1,0 +1,10 @@
+name = "prime_gap_characterization"
+defaultTargets = ["PrimeGapCharacterization"]
+
+[[lean_lib]]
+name = "PrimeGapCharacterization"
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.33.1"
